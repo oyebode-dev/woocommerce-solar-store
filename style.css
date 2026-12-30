@@ -1,0 +1,48 @@
+/*
+Theme Name:   Storefront Solar Child
+Theme URI:    https://github.com
+Description:  Custom WooCommerce Child Theme for Solar & Electrical Equipment Store
+Author:       Oyebode Waliyi Ojo
+Template:     storefront
+Version:      1.0.0
+*/
+
+.solar-calc-box {
+    max-width: 520px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9fafb;
+    margin: 20px 0;
+}
+
+.solar-calc-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.solar-calc-row input {
+    width: 70px;
+    padding: 6px;
+}
+
+.solar-calc-result {
+    margin-top: 16px;
+    padding: 14px;
+    background: #eef6ff;
+    border-left: 4px solid #0066cc;
+    border-radius: 4px;
+}
+
+.trade-badge {
+    display: inline-block;
+    background: #16a34a;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
